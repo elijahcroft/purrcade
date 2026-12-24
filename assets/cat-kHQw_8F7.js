@@ -1,1 +1,0 @@
-export{t as createCat,n as makeCatIcons}from"./cat-4Jff10Wu.js";
