@@ -1,0 +1,1 @@
+export{f as createCat}from"./cat-CD_iQaQg.js";
