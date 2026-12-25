@@ -3,7 +3,9 @@ bloopo squidgeroo, skrimblo finkle, squeeb splishkin, snorf froth, chompus zorpl
 zoomba sprongle, moonch novabibble, beepo scritch, splorbit whirlimagoo, floofington fluffanella, pipsqueeb colossaloaf, jinglefritz sequinnifer, clonksalot grrbert, rosabimble lemurmur, marmalorp glorbulon,
 jujubop duvetta, hupsie bopkins, wobblegum sweetheart, kerboingo baboing, tadoof luckadoodle, pippalop fwizzwick, zhuzh fandooble, coocooloo spotsquatch, bananabas bowlivia, jungalunga glassandra,
 thudley brickolas, ottomanda yawnathan, loofalump quackary, eepsy lullabump, dozabelle groovinda, twinkazonk mochi, mambolini funkelstein, rolliolio wimblemew,
-jinglesnoot sleighma, puddingham gingersnoot, mistletoes frostopher`.split(`,`)){let[t,n]=e.trim().split(/\s+/);w[t]=n,w[n]=t}for(let e of`gworty cuddly sock
+jinglesnoot sleighma, puddingham gingersnoot, mistletoes frostopher,
+spudrick burritony, sockrates velcroline, boxworth puddlesworth, glompkin nonnabiscotta, woofert blorbert, elongabeth floatilda,
+  peepleton smidgeroo, nubbins crumbelina, wibblet bitsworth, teensabelle dozebud`.split(`,`)){let[t,n]=e.trim().split(/\s+/);w[t]=n,w[n]=t}for(let e of`gworty cuddly sock
 He knows your footsteps from everyone else's.
 He practises looking surprised when you come in.
 Once you were late. He sat by the door with one sock until ten.
@@ -625,5 +627,125 @@ frostopher shy pebble
 He sits by the freezer and hopes that you want peas.
 All of his snowflakes are different. He checked. It took a year.
 He came in once with the heating on, to say hello. He was small after that.
-He melts a little when he sees you. It is fine. It is only the corners.`.split(/\n\s*\n/)){let[t,...n]=e.trim().split(`
+He melts a little when he sees you. It is fine. It is only the corners.
+
+spudrick sleepy pebble
+He was in the drawer for a whole winter. He calls it a holiday.
+Somebody nearly peeled him once. They still send a card.
+He has a small green shoot. He waters it when he thinks you are out.
+He moved to the drawer next to your bed. For the view, he says.
+
+burritony cuddly ribbon
+He got wrapped up once, for five minutes. That was in spring.
+Stairs are the quickest part of his day.
+He was unwrapped for the wash. He did not speak until he was back in.
+There is room for one of your hands in there. Only yours.
+
+sockrates clumsy sock
+He asks a lot of questions. Most of them are about the other sock.
+He can hop up a whole staircase. Down is still in planning.
+He took it off one evening. He has feet. We agreed not to mention it.
+He found the other sock. It is on your pillow.
+
+velcroline kind spoon
+She went to the shops for nothing. She came back with eleven things.
+She has been looking for the remote. It is on her back.
+In autumn she is mostly leaves.
+There is a photo of you in there. She knows that one is there.
+
+boxworth shy key
+He bought a big house once. He lives in the box it came with.
+He has cut a window. It looks out at the inside of another box.
+When it rains he sits in the middle and says nothing for hours.
+He wrote a name on the lid. It is his, and under it is yours.
+
+puddlesworth dreamy cork
+He sat down in a hurry once and had to be collected with a spoon.
+He fits into any bowl. He has a list of the ones he liked.
+On hot days he is mostly in the kitchen, and also a little in the hall.
+In your lap he keeps his shape. He is not sure how.
+
+glompkin cuddly bead
+He says hello for as long as you let him.
+He hugged a lamp post for a whole evening. It was new in the street.
+He cannot wave. He tried, and somebody was in his arms.
+He let go of you once, to fetch a blanket for two.
+
+nonnabiscotta bossy biscuit
+She has knitted something for you. It has four sleeves. It is for later.
+You have eaten, you say. She asks what. Then she cooks.
+She knows everybody's name and uses your cousin's.
+There is a chair in her kitchen that nobody may sit on. It is yours.
+
+woofert lively leaf
+He fetches. He sits. He gives a paw. Nobody taught him.
+The postman has asked twice what he is.
+He saw his reflection once and thought it was a very nice cat.
+He waits at the door at five. You come at six. He knows.
+
+blorbert hungry letter
+He sat down in May. The floor still talks about it.
+He is on a diet. He eats it after dinner.
+He once moved over a little so that somebody could sit. The sofa is in the garden now.
+The whole of him leans on you a little. He is being careful.
+
+elongabeth proud feather
+She is in the hall. She is also in the kitchen.
+Her tail hears about things a day later.
+She got the hiccups in April. They came out in June.
+She can hug you from both sides of the door.
+
+floatilda curious shell
+She went out for some air and came back with it.
+Indoors she is held on to with a spoon.
+She has seen the top of the wardrobe. She says it needs doing.
+Every night she lets a little out so that she lands next to you.
+
+peepleton curious feather
+He says peep. It is about everything.
+A duck once turned round for him. They are still in touch.
+Smidgeroo was there before him. Or after him. They have stopped asking.
+At night he says it one last time, quietly, into your sleeve.
+
+nubbins brave pebble
+He jumped onto the first step. It took the morning.
+He asked for longer legs. He got a biscuit and forgot.
+When he wags his tail, it is hard to be sure.
+He ran all the way to you. From the other cushion.
+
+smidgeroo shy flower
+She has one spot. She did not have the heart to ask for more.
+On Sundays she stays out of the kitchen.
+Somebody looked at her and got out the salt. She is over it now.
+She only shows her spot to people she trusts. It is on her back. You have seen it.
+
+wibblet clumsy button
+He fell off the carpet.
+He has never seen a straight picture. He says they all lean.
+Bitsworth walks next to him, on the side he falls to.
+When he leans on you, that is on purpose.
+
+crumbelina hungry biscuit
+She was found under the oven. She had been living well.
+Everything that falls down is hers. She has read the rules.
+She knows the two of you by your socks.
+She has never looked further up than your knee. She thinks you are very tall and very nice.
+
+teensabelle proud ribbon
+The bow was a present. She was the wrapping.
+When it is windy, she has to be held by the feet.
+She takes it off to sleep. Then nobody can find her.
+She said you may wear it once. Only at home, and only for a minute.
+
+bitsworth kind sock
+His paws came first. The rest was sent on later.
+He tried to pick up a pea. There were a lot of peas in the end.
+You always hear him coming. He thinks he is sneaking.
+He puts one paw on your hand. Then your hand is gone and it is warm.
+
+dozebud sleepy key
+She has been here for a week. She will be told when she wakes up.
+She walks in her sleep, and she is good at it.
+She once opened both eyes. Somebody took a photo. It is blurred.
+She dreams of a place with two people in it. She woke up and it was here.`.split(/\n\s*\n/)){let[t,...n]=e.trim().split(`
 `).map(e=>e.trim()),[r,i,a]=t.split(` `);C[r]={id:r,nature:i===`silly`?`clumsy`:i,thing:a,friend:w[r],tale:n}}var T=[2,3,4,5],E=[{cat:`jinglesnoot`},{hats:[`santa`,`antlers`],wear:{girl:`santa`,boy:`antlers`}},{tokens:30},{cat:`mistletoes`,tokens:10,big:1},{cat:`gingersnoot`,hats:[`elf`],tokens:20,big:1},{tickets:60},{cat:`puddingham`},{tokens:20},{hats:[`starhat`]},{tickets:80},{cat:`sleighma`,big:1},{tokens:25,tickets:60,big:1},{thing:`stocking`},{tokens:20},{tickets:100},{tokens:25},{cat:`frostopher`,tickets:100,big:1}],D={x:6.4,z:-1.6,r:1.05,h:3.4},O=[[-.52,1.24],[.5,1.2],[-1.3,.72],[1.32,.66],[-1.42,-.36],[1.46,-.42]].map(([e,t])=>({x:D.x+e,z:D.z+t})),k={x:D.x+.15,z:D.z+2.2,side:.66},A={x:-64.4,z:4.2,r:.72},j=[{...A,reach:1.45},{x:-70.7,z:-1.6,reach:1.7},{x:-49.3,z:-1.6,reach:1.7}],M={stocking:{name:`Sleepy Stocking`,text:`A cat bed. It is by the tree.`,x:D.x+2.05,z:D.z-.75,ry:-.35}};export{h as C,r as D,a as E,y as O,i as S,n as T,g as _,j as a,f as b,x as c,S as d,e as f,b as g,t as h,E as i,C as l,v as m,k as n,M as o,_ as p,O as r,D as s,A as t,T as u,m as v,p as w,u as x,d as y};
